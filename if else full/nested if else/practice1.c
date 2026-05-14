@@ -1,0 +1,28 @@
+/*1) Check whether number is 
+	odd and negative
+	odd and positive
+	even and positive
+	even and negative*/
+#include<stdio.h>
+int main()
+{
+    int n;
+    printf("enter a number:");
+    scanf("%d",&n);
+    if (n % 2 == 0)
+    {
+        if(n < 0)
+        {
+            printf("the number is even and negative");
+        } else {
+            printf("the number is even and positive");
+        }
+    } else {
+        if(n < 0){
+        printf("the number is odd and negative ");
+        } else {
+            printf("the number is odd and positive");
+        }
+    }
+    return 0;
+}
